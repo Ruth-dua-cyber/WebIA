@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">SRC Sports Academy</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="sports.html" class="nav-link">Sports</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="book-online.html" class="nav-link btn-cta">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-bar" placeholder="Search sports, events...">
+            <button class="search-btn">🔍</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Academy Blog</h1>
+            <p>News, Updates & Insights from SRC Sports Academy</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <article class="blog-post">
+                    <div class="post-image">📸</div>
+                    <div class="post-content">
+                        <span class="post-date">May 12, 2026</span>
+                        <h3>Championship Victory: Football Team Takes Regional Title</h3>
+                        <p>In an exciting match last weekend, our football team claimed the regional championship with a thrilling 3-2 victory. Coach James's strategic approach and the players' dedication were instrumental in this historic win.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🏅</div>
+                    <div class="post-content">
+                        <span class="post-date">May 10, 2026</span>
+                        <h3>New Taekwondo Program Launches Successfully</h3>
+                        <p>We're thrilled to announce the successful launch of our new Taekwondo program! Over 100 registrations in the first week. Join Coach Sarah's classes to learn discipline and self-defense.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🎖️</div>
+                    <div class="post-content">
+                        <span class="post-date">May 8, 2026</span>
+                        <h3>Athlete Spotlight: Rising Star Emma's Journey</h3>
+                        <p>Meet Emma, one of our most dedicated gymnastics athletes. Her commitment to excellence and positive attitude inspire everyone around her. Read her amazing story of perseverance and achievement.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🏆</div>
+                    <div class="post-content">
+                        <span class="post-date">May 5, 2026</span>
+                        <h3>Spring Season Events: Mark Your Calendars</h3>
+                        <p>The spring season is packed with exciting competitions and exhibitions. From volleyball tournaments to martial arts demonstrations, there's something for everyone. Check our events page for full schedule.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">💪</div>
+                    <div class="post-content">
+                        <span class="post-date">May 1, 2026</span>
+                        <h3>Training Tips: Building Endurance for Team Sports</h3>
+                        <p>Coach Michael shares his top 5 tips for building endurance in team sports. Learn about proper conditioning, nutrition, and mental preparation to take your game to the next level.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🌟</div>
+                    <div class="post-content">
+                        <span class="post-date">April 28, 2026</span>
+                        <h3>Community Engagement: Sports for Social Impact</h3>
+                        <p>SRC Sports Academy partners with local organizations to bring sports and fitness opportunities to underserved communities. Learn how sports can be a catalyst for positive change.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🎯</div>
+                    <div class="post-content">
+                        <span class="post-date">April 25, 2026</span>
+                        <h3>Goal Setting in Sports: A Coach's Perspective</h3>
+                        <p>How to set realistic, achievable goals for your athletic development. Coach Sarah explains the importance of goal-setting and shares her proven methodology for success.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">🤝</div>
+                    <div class="post-content">
+                        <span class="post-date">April 22, 2026</span>
+                        <h3>Team Building Workshop: Strengthening Bonds</h3>
+                        <p>Last week, we hosted a team-building workshop focused on communication and trust. Athletes from different sports came together to build stronger connections and enhance teamwork.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to receive our latest news, events, and exclusive offers directly in your inbox</p>
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>SRC Sports Academy promotes athletic excellence and community engagement through diverse sports programs.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@srcsportsacademy.com</p>
+                <p>Phone: +1 (234) 567-8900</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

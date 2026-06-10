@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Online - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">SRC Sports Academy</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="sports.html" class="nav-link">Sports</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="book-online.html" class="nav-link btn-cta active">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-bar" placeholder="Search sports, events...">
+            <button class="search-btn">🔍</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Book Your Training Session</h1>
+            <p>Reserve Your Spot Today</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="form-section">
+        <div class="form-container">
+            <div class="form-wrapper">
+                <h2>Online Booking Form</h2>
+                <p class="form-subtitle">Schedule your training session with us</p>
+                
+                <form id="bookingForm" class="booking-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookName">Full Name *</label>
+                            <input type="text" id="bookName" name="bookName" placeholder="Enter your full name" required aria-required="true">
+                            <span class="error-message" id="bookNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bookEmail">Email Address *</label>
+                            <input type="email" id="bookEmail" name="bookEmail" placeholder="Enter your email" required aria-required="true">
+                            <span class="error-message" id="bookEmailError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookPhone">Phone Number *</label>
+                            <input type="tel" id="bookPhone" name="bookPhone" placeholder="Enter your phone number" required aria-required="true">
+                            <span class="error-message" id="bookPhoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bookAge">Age *</label>
+                            <input type="number" id="bookAge" name="bookAge" placeholder="Enter your age" min="8" max="120" required aria-required="true">
+                            <span class="error-message" id="bookAgeError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookSport">Select Sport *</label>
+                        <select id="bookSport" name="bookSport" required aria-required="true">
+                            <option value="">Choose a sport</option>
+                            <option value="football">Football</option>
+                            <option value="rugby">Rugby</option>
+                            <option value="taekwondo">Taekwondo</option>
+                            <option value="wrestling">Wrestling</option>
+                            <option value="judo">Judo</option>
+                            <option value="volleyball">Volleyball</option>
+                            <option value="ballet">Ballet</option>
+                            <option value="table-tennis">Table Tennis</option>
+                            <option value="gymnastics">Gymnastics</option>
+                            <option value="handball">Handball</option>
+                        </select>
+                        <span class="error-message" id="bookSportError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookLevel">Experience Level *</label>
+                        <select id="bookLevel" name="bookLevel" required aria-required="true">
+                            <option value="">Select your level</option>
+                            <option value="beginner">Beginner - No experience</option>
+                            <option value="intermediate">Intermediate - Some experience</option>
+                            <option value="advanced">Advanced - Competitive level</option>
+                        </select>
+                        <span class="error-message" id="bookLevelError"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookDate">Preferred Date *</label>
+                            <input type="date" id="bookDate" name="bookDate" required aria-required="true">
+                            <span class="error-message" id="bookDateError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bookTime">Preferred Time *</label>
+                            <select id="bookTime" name="bookTime" required aria-required="true">
+                                <option value="">Select time</option>
+                                <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
+                                <option value="afternoon">Afternoon (1:00 PM - 5:00 PM)</option>
+                                <option value="evening">Evening (5:00 PM - 8:00 PM)</option>
+                            </select>
+                            <span class="error-message" id="bookTimeError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookSessions">Number of Sessions *</label>
+                        <select id="bookSessions" name="bookSessions" required aria-required="true">
+                            <option value="">Select number of sessions</option>
+                            <option value="1">1 Trial Session ($25)</option>
+                            <option value="4">4 Sessions Package ($80)</option>
+                            <option value="8">8 Sessions Package ($140)</option>
+                            <option value="12">12 Sessions Package ($195)</option>
+                        </select>
+                        <span class="error-message" id="bookSessionsError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookMessage">Additional Notes / Questions (Optional)</label>
+                        <textarea id="bookMessage" name="bookMessage" placeholder="Any special requests or questions?" rows="4" aria-label="Additional notes"></textarea>
+                    </div>
+
+                    <div class="form-group captcha-group">
+                        <label>CAPTCHA Verification *</label>
+                        <div class="captcha-container">
+                            <div class="captcha-code">
+                                <span id="captchaCodeBook">XYZ789</span>
+                            </div>
+                            <input type="text" id="captchaInputBook" placeholder="Enter the code above" required aria-required="true">
+                            <button type="button" class="captcha-refresh" id="refreshCaptchaBook" title="Refresh CAPTCHA">🔄</button>
+                        </div>
+                        <span class="error-message" id="captchaErrorBook"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="bookTerms" name="bookTerms" required aria-required="true">
+                            I agree to the booking terms and conditions *
+                        </label>
+                        <span class="error-message" id="bookTermsError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Complete Booking</button>
+                </form>
+
+                <div id="bookingSuccessMessage" class="success-message" style="display: none;">
+                    <h3>✓ Booking Confirmed!</h3>
+                    <p>Your booking has been submitted successfully. A confirmation email will be sent to you shortly with session details and payment instructions.</p>
+                    <a href="index.html" class="btn btn-secondary">Return to Home</a>
+                </div>
+            </div>
+
+            <div class="booking-info">
+                <h3>Booking Information</h3>
+                <div class="info-box">
+                    <h4>📋 How It Works</h4>
+                    <ol>
+                        <li>Fill out the booking form</li>
+                        <li>Verify with CAPTCHA</li>
+                        <li>Receive confirmation email</li>
+                        <li>Complete payment</li>
+                        <li>Attend your session!</li>
+                    </ol>
+                </div>
+
+                <div class="info-box">
+                    <h4>💰 Pricing</h4>
+                    <ul>
+                        <li>Trial Session: $25</li>
+                        <li>4 Sessions: $80 (Save $20)</li>
+                        <li>8 Sessions: $140 (Save $60)</li>
+                        <li>12 Sessions: $195 (Save $105)</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h4>❓ FAQ</h4>
+                    <p><strong>Can I cancel?</strong> Yes, free cancellation up to 24 hours before.</p>
+                    <p><strong>What should I bring?</strong> Comfortable clothes, water, and determination!</p>
+                    <p><strong>How do I pay?</strong> Payment via email invoice (PayPal, card, bank transfer).</p>
+                </div>
+
+                <div class="info-box contact-box">
+                    <h4>📞 Need Help?</h4>
+                    <p>Email: bookings@srcsportsacademy.com</p>
+                    <p>Phone: +1 (234) 567-8900</p>
+                    <p>Hours: Mon-Fri 9AM-6PM, Sat 10AM-4PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>SRC Sports Academy promotes athletic excellence and community engagement through diverse sports programs.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@srcsportsacademy.com</p>
+                <p>Phone: +1 (234) 567-8900</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

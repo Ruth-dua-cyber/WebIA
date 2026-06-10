@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>SRC Sports Academy - Modern Sports Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">SRC Sports Academy</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="sports.html" class="nav-link">Sports</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="book-online.html" class="nav-link btn-cta">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-bar" placeholder="Search sports, events...">
+            <button class="search-btn">🔍</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video autoplay muted loop playsinline preload="auto" poster="https://upload.wikimedia.org/wikipedia/commons/7/74/Football_%28soccer_ball%29.svg" class="hero-video" crossorigin="anonymous">
+            <source src="https://archive.org/download/PDL_Soccer__Nashville_Metros_at_Springfield_Storm_10_June_2005/Metro_2005jun10.mp4" type="video/mp4">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to SRC Sports Academy</h1>
+            <p>Transform Your Passion into Excellence</p>
+            <a href="book-online.html" class="btn btn-primary">Book Your Session Today</a>
+            <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Visitor Counter -->
+    <div class="visitor-counter">
+        <p>Total Visitors: <span id="visitCount">1</span></p>
+    </div>
+
+    <!-- Sports Showcase -->
+    <section class="sports-showcase">
+        <div class="container">
+            <h2>Our Sports Programs</h2>
+            <p class="section-subtitle">Excellence Through Diverse Athletic Programs</p>
+            
+            <div class="sports-grid">
+                <div class="sport-card">
+                    <div class="sport-icon">⚽</div>
+                    <h3>Football</h3>
+                    <p>Dynamic team sport with strategic gameplay</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🏉</div>
+                    <h3>Rugby</h3>
+                    <p>Intense contact sport building resilience</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🥋</div>
+                    <h3>Taekwondo</h3>
+                    <p>Martial art emphasizing discipline and focus</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🤼</div>
+                    <h3>Wrestling</h3>
+                    <p>Combat sport developing strength and technique</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🥋</div>
+                    <h3>Judo</h3>
+                    <p>Japanese martial art emphasizing balance</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🏐</div>
+                    <h3>Volleyball</h3>
+                    <p>Team sport promoting coordination and agility</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🩰</div>
+                    <h3>Ballet</h3>
+                    <p>Classical dance developing grace and poise</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🏓</div>
+                    <h3>Table Tennis</h3>
+                    <p>Fast-paced sport sharpening reflexes</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🤸</div>
+                    <h3>Gymnastics</h3>
+                    <p>Artistic sport showcasing flexibility</p>
+                </div>
+                <div class="sport-card">
+                    <div class="sport-icon">🤾</div>
+                    <h3>Handball</h3>
+                    <p>High-energy team sport with skilled play</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Activities Section -->
+    <section class="new-activities">
+        <div class="container">
+            <h2>Exciting New Activities</h2>
+            <p class="section-subtitle">Join Our Expansion Programs</p>
+            
+            <div class="activities-grid">
+                <div class="activity-card featured">
+                    <h3>🥋 Taekwondo</h3>
+                    <p>Master the art of Korean martial combat. Build discipline, focus, and self-confidence through structured training.</p>
+                    <a href="sports.html#taekwondo" class="btn-link">Learn More →</a>
+                </div>
+                <div class="activity-card featured">
+                    <h3>🤼 Wrestling</h3>
+                    <p>Develop raw strength and tactical prowess. Our wrestling program builds champions with dedication and technique.</p>
+                    <a href="sports.html#wrestling" class="btn-link">Learn More →</a>
+                </div>
+                <div class="activity-card featured">
+                    <h3>🥋 Judo</h3>
+                    <p>Experience the gentle way. Judo teaches leverage, balance, and respect in a supportive community.</p>
+                    <a href="sports.html#judo" class="btn-link">Learn More →</a>
+                </div>
+                <div class="activity-card featured">
+                    <h3>🏐 Volleyball</h3>
+                    <p>Fly high with our volleyball program. Perfect for team players seeking coordination and competitive spirit.</p>
+                    <a href="sports.html#volleyball" class="btn-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-box">
+                <h3>1000+</h3>
+                <p>Active Athletes</p>
+            </div>
+            <div class="stat-box">
+                <h3>15+</h3>
+                <p>Sports Programs</p>
+            </div>
+            <div class="stat-box">
+                <h3>50+</h3>
+                <p>Expert Coaches</p>
+            </div>
+            <div class="stat-box">
+                <h3>100%</h3>
+                <p>Student Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Join the Academy?</h2>
+            <p>Start your athletic journey today</p>
+            <div class="cta-buttons">
+                <a href="register.html" class="btn btn-primary">Register Now</a>
+                <a href="book-online.html" class="btn btn-secondary">Book a Trial</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Embedded Media -->
+    <section class="media-section">
+        <div class="container">
+            <h2>Sports in Motion</h2>
+            <div class="media-grid">
+                <iframe width="100%" height="315" src="https://www.youtube.com/embed/jNQXAC9IVRw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter for news and event updates</p>
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>SRC Sports Academy promotes athletic excellence and community engagement through diverse sports programs.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@srcsportsacademy.com</p>
+                <p>Phone: +1 (234) 567-8900</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

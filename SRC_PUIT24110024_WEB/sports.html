@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">SRC Sports Academy</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="sports.html" class="nav-link active">Sports</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="book-online.html" class="nav-link btn-cta">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-bar" placeholder="Search sports, events...">
+            <button class="search-btn">🔍</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Sports Programs</h1>
+            <p>Discover Your Passion, Master Your Craft</p>
+        </div>
+    </section>
+
+    <!-- New Activities - Featured -->
+    <section class="new-activities-detail">
+        <div class="container">
+            <h2>New Exciting Activities</h2>
+            <p class="section-subtitle">Join Our Expansion Programs</p>
+            
+            <div class="sport-detail-grid">
+                <div class="sport-detail-card" id="wrestling">
+                    <div class="sport-detail-header">🤼</div>
+                    <h3>Wrestling</h3>
+                    <p>Combat sport developing strength, technique, and tactical prowess. Perfect for athletes seeking competitive excellence.</p>
+                    <div class="details">
+                        <p><strong>Schedule:</strong> Monday, Wednesday, Friday - 5:00 PM to 7:00 PM</p>
+                        <p><strong>Level:</strong> Beginner to Advanced</p>
+                        <p><strong>Coach:</strong> Coach James</p>
+                        <p><strong>Capacity:</strong> 20 athletes</p>
+                    </div>
+                    <a href="book-online.html" class="btn btn-primary">Enroll Now</a>
+                </div>
+
+                <div class="sport-detail-card" id="taekwondo">
+                    <div class="sport-detail-header">🥋</div>
+                    <h3>Taekwondo</h3>
+                    <p>Master the Korean martial art emphasizing high kicks, discipline, and self-defense. Build focus and confidence.</p>
+                    <div class="details">
+                        <p><strong>Schedule:</strong> Tuesday, Thursday, Saturday - 4:00 PM to 6:00 PM</p>
+                        <p><strong>Level:</strong> All Levels</p>
+                        <p><strong>Coach:</strong> Coach Sarah</p>
+                        <p><strong>Capacity:</strong> 25 athletes</p>
+                    </div>
+                    <a href="book-online.html" class="btn btn-primary">Enroll Now</a>
+                </div>
+
+                <div class="sport-detail-card" id="judo">
+                    <div class="sport-detail-header">🥋</div>
+                    <h3>Judo</h3>
+                    <p>The gentle way - master balance, leverage, and respect. A martial art focused on technique over strength.</p>
+                    <div class="details">
+                        <p><strong>Schedule:</strong> Monday, Wednesday, Friday - 6:30 PM to 8:00 PM</p>
+                        <p><strong>Level:</strong> Beginner to Advanced</p>
+                        <p><strong>Coach:</strong> Coach Sarah</p>
+                        <p><strong>Capacity:</strong> 18 athletes</p>
+                    </div>
+                    <a href="book-online.html" class="btn btn-primary">Enroll Now</a>
+                </div>
+
+                <div class="sport-detail-card" id="volleyball">
+                    <div class="sport-detail-header">🏐</div>
+                    <h3>Volleyball</h3>
+                    <p>High-energy team sport developing coordination, communication, and competitive spirit. Perfect for team players.</p>
+                    <div class="details">
+                        <p><strong>Schedule:</strong> Tuesday, Thursday, Saturday - 5:00 PM to 7:00 PM</p>
+                        <p><strong>Level:</strong> All Levels</p>
+                        <p><strong>Coach:</strong> Coach Michael</p>
+                        <p><strong>Capacity:</strong> 12 players per team</p>
+                    </div>
+                    <a href="book-online.html" class="btn btn-primary">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Established Sports -->
+    <section class="established-sports">
+        <div class="container">
+            <h2>Established Sports Programs</h2>
+            <p class="section-subtitle">Excellence in Traditional Athletics</p>
+            
+            <div class="sports-cards-grid">
+                <div class="sport-card-full">
+                    <h3>⚽ Football</h3>
+                    <p>Dynamic team sport combining strategy, skill, and athleticism. Build teamwork and competitive excellence.</p>
+                    <span class="schedule-tag">Mon, Wed, Fri - 4:00 PM</span>
+                </div>
+                <div class="sport-card-full">
+                    <h3>🏉 Rugby</h3>
+                    <p>Intense contact sport developing strength, resilience, and tactical thinking. For committed athletes.</p>
+                    <span class="schedule-tag">Tue, Thu, Sat - 5:30 PM</span>
+                </div>
+                <div class="sport-card-full">
+                    <h3>🩰 Ballet</h3>
+                    <p>Classical dance developing grace, poise, and artistic expression. Master technique and performance.</p>
+                    <span class="schedule-tag">Mon, Wed, Fri - 6:00 PM</span>
+                </div>
+                <div class="sport-card-full">
+                    <h3>🏓 Table Tennis</h3>
+                    <p>Fast-paced sport sharpening reflexes, precision, and strategic thinking. Individual or team formats.</p>
+                    <span class="schedule-tag">Tue, Thu - 7:00 PM</span>
+                </div>
+                <div class="sport-card-full">
+                    <h3>🤾 Handball</h3>
+                    <p>High-energy team sport combining speed, accuracy, and tactical plays. Build endurance and teamwork.</p>
+                    <span class="schedule-tag">Wed, Fri, Sat - 6:00 PM</span>
+                </div>
+                <div class="sport-card-full">
+                    <h3>🤸 Gymnastics</h3>
+                    <p>Artistic sport showcasing flexibility, strength, and coordination. Suitable for all age levels.</p>
+                    <span class="schedule-tag">Sat, Sun - 10:00 AM & 2:00 PM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Q&A Section -->
+    <section class="qa-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <p class="section-subtitle">Community Engagement & Support</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3>What is the age requirement for sports programs?</h3>
+                    <p>Most programs are open to ages 8 and above. Specific requirements vary by sport. Contact us for details on youth or adult programs.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do I need prior experience?</h3>
+                    <p>No! We have beginner-friendly sessions for all sports. Our coaches are experienced in working with athletes of all levels.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What equipment is needed?</h3>
+                    <p>Basic equipment is provided. For sports like martial arts, we have beginner sets available. Specialized equipment can be purchased or rented.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How do I register?</h3>
+                    <p>Visit our <a href="register.html">registration page</a> to sign up. You can also book trial sessions on the <a href="book-online.html">booking page</a>.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are scholarships available?</h3>
+                    <p>Yes, merit-based scholarships are available for exceptional athletes. Inquire at info@srcsportsacademy.com for details.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I change sports programs?</h3>
+                    <p>Absolutely! Athletes can explore multiple programs. We encourage trying different sports to find your passion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Forum -->
+    <section class="community-forum">
+        <div class="container">
+            <h2>Community Discussion Forum</h2>
+            <p class="section-subtitle">Share Your Experiences & Connect</p>
+            
+            <div class="forum-posts">
+                <div class="forum-post">
+                    <div class="post-header">
+                        <h4>Tips for Improving Your Football Skills</h4>
+                        <small>Posted by Coach James - 2 days ago</small>
+                    </div>
+                    <p>Here are some key techniques to enhance your game: footwork, positioning, and consistent practice. Remember, improvement comes from dedication!</p>
+                    <div class="post-stats">👍 45 replies</div>
+                </div>
+                <div class="forum-post">
+                    <div class="post-header">
+                        <h4>New Judo Class - All Levels Welcome!</h4>
+                        <small>Posted by Coach Sarah - 1 week ago</small>
+                    </div>
+                    <p>Excited to announce our new Judo program! Starting next month with experienced instruction. First class is free for beginners. Who's joining?</p>
+                    <div class="post-stats">👍 123 replies</div>
+                </div>
+                <div class="forum-post">
+                    <div class="post-header">
+                        <h4>Success Story: From Beginner to Champion</h4>
+                        <small>Posted by Student Athlete - 5 days ago</small>
+                    </div>
+                    <p>My journey with the academy changed my life. In just one year, I went from never playing rugby to making the regional team. Thank you, SRC!</p>
+                    <div class="post-stats">👍 89 replies</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>SRC Sports Academy promotes athletic excellence and community engagement through diverse sports programs.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@srcsportsacademy.com</p>
+                <p>Phone: +1 (234) 567-8900</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SRC Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
